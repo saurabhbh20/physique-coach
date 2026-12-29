@@ -4,7 +4,7 @@
 
 ![Twelve numbered male body shapes, from very thin to very heavy, with a short description under each](assets/body-chart-men.jpg)
 
-**Pick two numbers: where you are, and where you want to be.** The skill also includes an animated version you can click: download [`assets/body-chart.html`](assets/body-chart.html) and open it in a browser.
+**Pick two numbers: where you are, and where you want to be.** [Try the animated chart in your browser](https://saurabhbh20.github.io/physique-coach/assets/body-chart.html).
 
 <details>
 <summary>See the female chart</summary>
