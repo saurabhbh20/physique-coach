@@ -21,9 +21,9 @@ Read `references/intake-questions.md` and work through it.
 
 ### Body chart
 
-`assets/body-chart.html` shows 12 numbered, animated body shapes, male and female, front and side. Give it to the person in the way your environment allows: open or send the file, or create a private page from it. Ask for two numbers: now and goal.
+`assets/body-chart.html` shows 12 numbered, animated body shapes, male and female. Its code embeds large pictures, so don't read the file into context. Give it to the person in the way your environment allows: open or send the file, or create a private page from it. Ask for two numbers: now and goal.
 
-If you can't show it, paste this list instead:
+If only still images work, show `assets/body-chart-men.jpg` or `assets/body-chart-women.jpg`, which have the same numbers and descriptions. If you can't show either, paste this list:
 
 1 very thin · 2 thin · 3 thin with a belly · 4 average and soft · 5 average and fit · 6 lean and athletic · 7 lean and muscular · 8 big and muscular · 9 strong with a belly · 10 slightly overweight · 11 overweight · 12 very heavy
 
